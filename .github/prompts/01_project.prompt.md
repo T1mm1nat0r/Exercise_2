@@ -1,0 +1,1 @@
+We are building an AI-powered appointment scheduling tool called SmartScheduler. The app helps users schedule, reschedule, and cancel appointments using structured interactions. Present your initial plan and wait for Gherkin scenarios before generating any code or components. Follow each scenario step by step.
